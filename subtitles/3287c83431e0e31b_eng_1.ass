@@ -1,0 +1,50 @@
+[Script Info]
+Title: English (US)
+ScaledBorderAndShadow: yes
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Top Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00D9D9DB,&H000000FF,&H002E2E2F,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Flashback Italics,Trebuchet MS,24,&H00D9D9DB,&H000000FF,&H002E2E2F,&H78171718,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Flashback Top,Trebuchet MS,24,&H00D9D9DB,&H000000FF,&H002E2E2F,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Top Italics Lowered,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0035,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:21.59,0:00:25.55,Default,Sign,0000,0000,0000,,{\an8\fnArial\fscx60\fax-0.7\fs20\bord0.2\shad1.5\pos(148.667,120.667)\c&H7E7776&\3c&H7F736E&\4c&H6E6E70&\frz21.18\frx346\fry346}Ogata Automotive
+Dialogue: 0,0:02:45.94,0:02:47.73,Default,Sign,0000,0000,0000,,{\fad(200,)\blur5\t(0,310,\blur0.3)\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFFFFFF&\t(560,561,\c&H6000E6&)\t(580,1000,\c&H0100D1&)\pos(320,345)}MF Ghost
+Dialogue: 0,0:03:53.72,0:03:54.32,Default,Sign,0000,0000,0000,,{\fad(200,300)\bord0\alpha&H20&\fscy28\fscx200\shad0\b1\fnArial\blur6\p1\c&H001FFF&\pos(506.667,304.667)}m 0 0 l 100 0 100 100 0 100{\p0}
+Dialogue: 1,0:03:53.72,0:03:58.10,Default,Sign,0000,0000,0000,,{\fad(330,300)\bord0.5\shad1.5\b1\fnArial\blur0.3\fax-0.15\3c&H5B5B5B&\t(4050,4620,\blur5)\pos(508.667,302.667)}Tire Management
+Dialogue: 0,0:04:34.34,0:04:37.34,Default,Sign,0000,0000,0000,,{\fnCourier New\an8\fscx80\blur0.3\shad2\bord0\b1\fs14\4a&60&\frz18.72\fay0.01\fax-0.36\c&HBBBEB2&\pos(260.001,196.666)\4c&H080808&\frx4\fry354}Enoshima Electric\N{\fay0.025}Railway\h
+Dialogue: 1,0:04:34.34,0:04:37.34,Default,Sign,0000,0000,0000,,{\fnCourier New\an8\fscx80\blur0.3\shad0\bord0\b1\fs14\frz18.72\fay0.01\fax-0.36\c&H9BD23B&\pos(259.333,196)\frx4\fry354}Enoshima Electric\N{\fay0.025}Railway\h
+Dialogue: 0,0:04:37.34,0:04:40.72,Default,Sign,0000,0000,0000,,{\fnCourier New\an8\fscx80\blur0.3\shad0\fay-0.05\bord0\b1\fs9\c&HD0D8B9&\pos(191.833,21)}Enoshima Electric\NRailway
+Dialogue: 1,0:04:37.34,0:04:40.72,Default,Sign,0000,0000,0000,,{\fnCourier New\an8\fscx80\blur0.3\shad0\fay-0.05\bord0\b1\fs9\c&H9BD23B&\pos(190.467,20)}Enoshima Electric\NRailway
+Dialogue: 0,0:07:47.24,0:07:53.25,Default,Sign,0000,0000,0000,,{\shad0\fs12\bord1.2\blur0.3\3c&H76DCD0&\c&H477A72&\frz22.42\pos(234.666,59.334)}Part-Time Workers
+Dialogue: 0,0:07:47.24,0:07:53.25,Default,Sign,0000,0000,0000,,{\fnArial\bord0\shad0\blur0.3\fscx90\fs14\fax0.02\fay-0.14\c&H4C6380&\pos(280.667,88.667)\frx0\fry358}Wanted
+Dialogue: 0,0:10:21.02,0:10:21.35,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(-140,218,200,218)}MF Ghost
+Dialogue: 0,0:10:21.35,0:10:21.56,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(200,218,340,218)}MF Ghost
+Dialogue: 0,0:10:21.56,0:10:21.77,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(340,218,420,218)}MF Ghost
+Dialogue: 0,0:10:21.77,0:10:22.77,Default,Sign,0000,0000,0000,,{\fad(0,300)\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(420,218,440,218,0,200)}MF Ghost
+Dialogue: 1,0:10:22.56,0:10:25.07,Default,Sign,0000,0000,0000,,{\fad(530,0)\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&H0100D1&\pos(440,218)}MF Ghost
+Dialogue: 0,0:10:26.11,0:10:26.44,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(-140,218,200,218)}MF Ghost
+Dialogue: 0,0:10:26.44,0:10:26.65,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(200,218,340,218)}MF Ghost
+Dialogue: 0,0:10:26.65,0:10:26.86,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(340,218,420,218)}MF Ghost
+Dialogue: 0,0:10:26.86,0:10:30.07,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(420,218,440,218,0,200)}MF Ghost
+

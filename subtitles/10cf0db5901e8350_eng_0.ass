@@ -1,0 +1,364 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Top Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Flashback Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Flashback Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Top Italics Lowered,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:09.67,0:00:12.82,Default,Aiba,0,0,0,,Are you kidding me? Check your phone, Ogata!
+Dialogue: 0,0:00:12.82,0:00:15.25,Default,Aiba,0,0,0,,You guys are in tomorrow's race!
+Dialogue: 0,0:00:15.25,0:00:16.00,Default,Ogata/Kanata,0,0,0,,Huh?
+Dialogue: 0,0:00:16.00,0:00:18.13,Default,Aiba,0,0,0,,You can earn some prize money, too!
+Dialogue: 0,0:00:18.69,0:00:21.12,Default,Ogata/Kanata,0,0,0,,Huh?!
+Dialogue: 0,0:00:21.59,0:00:25.55,Default,Sign,0,0,0,,{\an8\fnArial\fscx60\fax-0.7\fs20\bord0.2\shad1.5\pos(148.667,120.667)\c&H7E7776&\3c&H7F736E&\4c&H6E6E70&\frz21.18\frx346\fry346}Ogata Automotive
+Dialogue: 0,0:00:22.93,0:00:29.81,Default,Ogata,0,0,0,,After last night, I was so excited, I barely \Ngot any sleep, and now I'm paying for it.
+Dialogue: 0,0:00:30.09,0:00:34.02,Default,Kanata,0,0,0,,I'm sorry. I got a full eight hours of sleep.
+Dialogue: 0,0:00:34.02,0:00:37.44,Default,Ogata,0,0,0,,No, no, that's nothing to apologize for.
+Dialogue: 0,0:00:38.27,0:00:41.69,Default,Ogata,0,0,0,,And you weren't kidding before.\NThese tires are done.
+Dialogue: 0,0:00:41.90,0:00:46.48,Default,Ogata,0,0,0,,Gonna need to change 'em before taking to \Nthe start line tomorrow. They're free now.
+Dialogue: 0,0:00:46.48,0:00:49.33,Default,Kanata,0,0,0,,I'm glad it won't cost you any extra.
+Dialogue: 0,0:00:49.68,0:00:51.27,Default,Ogata,0,0,0,,It's not just the tires, either.
+Dialogue: 0,0:00:51.27,0:00:53.59,Default,Ogata,0,0,0,,After the display the 86 put on yesterday,
+Dialogue: 0,0:00:53.59,0:00:57.42,Default,Ogata,0,0,0,,we've been inundated with offers\Nof parts to tune it up at no cost.
+Dialogue: 0,0:00:58.03,0:01:03.18,Default,Ogata,0,0,0,,The best thing about this car is the \Nwide range of aftermarket parts available.
+Dialogue: 0,0:01:03.63,0:01:07.37,Default,Ogata,0,0,0,,It's too late for this race, but by the \Nsecond round at Lake Ashinoko,
+Dialogue: 0,0:01:07.37,0:01:10.64,Default,Ogata,0,0,0,,you can expect the 86 \Nto be nicely souped-up.
+Dialogue: 0,0:01:11.01,0:01:12.24,Default,Ogata,0,0,0,,So look forward to that.
+Dialogue: 0,0:01:17.34,0:01:21.82,Default,Ogata,0,0,0,,Let's try and take care of everything\N we can do today. Any requests?
+Dialogue: 0,0:01:21.82,0:01:23.32,Default,Kanata,0,0,0,,Well, there is one thing.
+Dialogue: 0,0:01:23.82,0:01:26.11,Default,Kanata,0,0,0,,Could you turn off the traction control?
+Dialogue: 0,0:01:26.51,0:01:28.74,Default,Ogata,0,0,0,,The traction control's no good?
+Dialogue: 0,0:01:28.74,0:01:32.70,Default,Ogata,0,0,0,,I've upgraded it in the past, \Nso it should be up to modern standards.
+Dialogue: 0,0:01:32.70,0:01:34.08,Default,Kanata,0,0,0,,Oh, it works fine.
+Dialogue: 0,0:01:34.80,0:01:37.61,Default,Kanata,0,0,0,,I'd just have more control without it.
+Dialogue: 0,0:01:37.61,0:01:40.22,Default,Ogata,0,0,0,,Roger that. I'll have it done \Nby the end of the day.
+Dialogue: 0,0:01:42.10,0:01:46.63,Default,Kanata,0,0,0,,Sorry about this, but is it all right if \NI leave it to you and head out, Ogata-san?
+Dialogue: 0,0:01:46.63,0:01:48.97,Default,Kanata,0,0,0,,I promised I'd meet up with Ren.
+Dialogue: 0,0:01:48.97,0:01:50.97,Default,Ogata,0,0,0,,Saionji-san's daughter? That Ren-chan?
+Dialogue: 0,0:01:50.97,0:01:51.72,Default,Kanata,0,0,0,,Yep.
+Dialogue: 0,0:01:51.72,0:01:54.93,Default,Ogata,0,0,0,,Man, that name takes me back.
+Dialogue: 0,0:01:54.93,0:02:00.80,Default,Ogata,0,0,0,,I remember her dad would bring her \Nto the shop when she was about this big.
+Dialogue: 0,0:02:01.17,0:02:05.36,Default,Ogata,0,0,0,,She had this round, cherublike face,\N but she was a stubborn little rascal.
+Dialogue: 0,0:02:05.36,0:02:07.11,Default,Ogata,0,0,0,,I'm laughing just remembering.
+Dialogue: 0,0:02:07.38,0:02:12.41,Default,Ogata,0,0,0,,{\t(4520,5000,\3c&HFFFFFF&\4c&HFFFFFF&)}Everyone used to say \Nshe should've been born a boy.
+Dialogue: 0,0:02:12.75,0:02:15.81,Default,Ogata,0,0,0,,I wonder if she's a bit more girly now.
+Dialogue: 0,0:02:15.81,0:02:18.21,Default,Ogata,0,0,0,,I'm kinda scared to,\N but I'd like to see her again.
+Dialogue: 0,0:02:18.21,0:02:19.67,Default,Ogata,0,0,0,,Get her to come by next time.
+Dialogue: 0,0:02:20.40,0:02:21.71,Default,Kanata,0,0,0,,I'll let her know.
+Dialogue: 0,0:02:45.94,0:02:47.73,Default,Sign,0,0,0,,{\fad(200,)\blur5\t(0,310,\blur0.3)\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFFFFFF&\t(560,561,\c&H6000E6&)\t(580,1000,\c&H0100D1&)\pos(320,345)}MF Ghost
+Dialogue: 0,0:03:53.72,0:03:54.32,Default,Sign,0,0,0,,{\fad(200,300)\bord0\alpha&H20&\fscy28\fscx200\shad0\b1\fnArial\blur6\p1\c&H001FFF&\pos(506.667,304.667)}m 0 0 l 100 0 100 100 0 100{\p0}
+Dialogue: 1,0:03:53.72,0:03:58.10,Default,Sign,0,0,0,,{\fad(330,300)\bord0.5\shad1.5\b1\fnArial\blur0.3\fax-0.15\3c&H5B5B5B&\t(4050,4620,\blur5)\pos(508.667,302.667)}Tire Management
+Dialogue: 0,0:03:58.60,0:04:01.02,Default,Kanata,0,0,0,,The Enoden is so fun.
+Dialogue: 0,0:04:01.02,0:04:03.86,Default,Kanata,0,0,0,,I'm amazed how it feels \Nlike a ride in a theme park,
+Dialogue: 0,0:04:03.86,0:04:08.77,Default,Kanata,0,0,0,,but it's just a part of everyone's \Nregular, everyday transport.
+Dialogue: 0,0:04:09.09,0:04:11.42,Default,Kanata,0,0,0,,It really suits Kamakura.
+Dialogue: 0,0:04:12.07,0:04:14.15,Italics,Ren,0,0,0,,{\t(1770,2070,\3c&HFFFFFF&\4c&HFFFFFF&)}He hasn't realized...
+Dialogue: 0,0:04:14.62,0:04:18.70,Italics,Ren,0,0,0,,{\t(3690,4060,\3c&HFFFFFF&\4c&HFFFFFF&)}He hasn't realized that \NI'm the MFG Angel from before.
+Dialogue: 0,0:04:19.03,0:04:23.52,Italics,Ren,0,0,0,,{\3c&HFFFFFF&\4c&HFFFFFF&)\t(50,280,\3c&H000000&\4c&H171718&)}Unbelievable. Are all boys this dense?
+Dialogue: 0,0:04:23.52,0:04:27.81,Italics,Ren,0,0,0,,I know I look a bit different, but wouldn't \Nmy voice or whatever give me away?
+Dialogue: 0,0:04:29.34,0:04:33.34,Italics,Ren,0,0,0,,Then again, maybe it's for the best.
+Dialogue: 0,0:04:34.34,0:04:37.34,Default,Sign,0,0,0,,{\fnCourier New\an8\fscx80\blur0.3\shad2\bord0\b1\fs14\4a&60&\frz18.72\fay0.01\fax-0.36\c&HBBBEB2&\pos(260.001,196.666)\4c&H080808&\frx4\fry354}Enoshima Electric\N{\fay0.025}Railway\h
+Dialogue: 1,0:04:34.34,0:04:37.34,Default,Sign,0,0,0,,{\fnCourier New\an8\fscx80\blur0.3\shad0\bord0\b1\fs14\frz18.72\fay0.01\fax-0.36\c&H9BD23B&\pos(259.333,196)\frx4\fry354}Enoshima Electric\N{\fay0.025}Railway\h
+Dialogue: 0,0:04:34.76,0:04:37.34,Default,Kanata,0,0,0,,You seem a bit down today, Ren.
+Dialogue: 0,0:04:37.34,0:04:39.21,Default,Kanata,0,0,0,,Are you feeling all right?
+Dialogue: 0,0:04:37.34,0:04:40.72,Default,Sign,0,0,0,,{\fnCourier New\an8\fscx80\blur0.3\shad0\fay-0.05\bord0\b1\fs9\c&HD0D8B9&\pos(191.833,21)}Enoshima Electric\NRailway
+Dialogue: 1,0:04:37.34,0:04:40.72,Default,Sign,0,0,0,,{\fnCourier New\an8\fscx80\blur0.3\shad0\fay-0.05\bord0\b1\fs9\c&H9BD23B&\pos(190.467,20)}Enoshima Electric\NRailway
+Dialogue: 0,0:04:39.21,0:04:42.17,Default,Ren,0,0,0,,Oh, it's nothing. I'm totally fine!
+Dialogue: 0,0:04:42.17,0:04:44.63,Default,Ren,0,0,0,,Just thinking about stuff.
+Dialogue: 0,0:04:44.63,0:04:46.10,Default,Kanata,0,0,0,,That's good, then.
+Dialogue: 0,0:04:47.15,0:04:49.44,Default,Kanata,0,0,0,,I'll send the picture to your phone, Ren.
+Dialogue: 0,0:04:50.17,0:04:54.18,Default,Kanata,0,0,0,,After all, two people looking at \Nthe same phone can be a bit awkward.
+Dialogue: 0,0:04:54.18,0:04:58.57,Default,Ren,0,0,0,,Thanks. But are you sure? \NIsn't this picture special to you?
+Dialogue: 0,0:04:58.57,0:05:03.58,Default,Kanata,0,0,0,,I should be the one thanking you. \NIf it wasn't for you, I'd be helpless.
+Dialogue: 0,0:05:03.87,0:05:06.00,Default,Kanata,0,0,0,,You're so kind.
+Dialogue: 0,0:05:06.00,0:05:07.84,Default,Kanata,0,0,0,,You're like an angel.
+Dialogue: 0,0:05:10.66,0:05:15.66,Default,Ren,0,0,0,,Y'know, Kanata, I think the key clue \Nto finding this location we're looking for
+Dialogue: 0,0:05:15.66,0:05:19.30,Default,Ren,0,0,0,,might be this modern-looking \Nbuilding on the right edge here.
+Dialogue: 0,0:05:19.30,0:05:21.68,Default,Kanata,0,0,0,,Yes, I was thinking that, too.
+Dialogue: 0,0:05:21.68,0:05:24.63,Default,Kanata,0,0,0,,Here's hoping it's still standing.
+Dialogue: 0,0:05:24.63,0:05:28.53,Default,Ren,0,0,0,,I'm sure it is. Kamakura doesn't change much.
+Dialogue: 0,0:05:29.53,0:05:33.50,Italics,Ren,0,0,0,,But I don't think it's around here.\N This building...
+Dialogue: 0,0:05:33.50,0:05:35.56,Default,Kanata,0,0,0,,From what I can see, there's no sign of it.
+Dialogue: 0,0:05:36.89,0:05:39.41,Italics,Ren,0,0,0,,You don't even check the picture, do you?
+Dialogue: 0,0:05:40.16,0:05:43.92,Italics,Ren,0,0,0,,Then again, you've probably looked at it a lot.
+Dialogue: 0,0:05:48.12,0:05:49.83,Default,Ren,0,0,0,,It's huge!
+Dialogue: 0,0:05:49.83,0:05:52.17,Default,Ren,0,0,0,,Hey, Kanata, take a picture.
+Dialogue: 0,0:05:52.98,0:05:55.48,Default,Ren,0,0,0,,So if we do this...
+Dialogue: 0,0:05:55.48,0:05:57.43,Default,Ren,0,0,0,,And change this like {\i1}this{\i0}...
+Dialogue: 0,0:05:57.43,0:05:59.18,Default,Kanata,0,0,0,,This is complicated.
+Dialogue: 0,0:06:03.15,0:06:07.53,Default,Ren,0,0,0,,Nicely done! You've got a knack \Nfor this, Kanata. It turned out cute.
+Dialogue: 0,0:06:07.53,0:06:11.56,Default,Ren,0,0,0,,Y'know, our moms both went to art school. \NMaybe you take after yours.
+Dialogue: 0,0:06:11.88,0:06:13.48,Default,Ren,0,0,0,,Let's get you in one!
+Dialogue: 0,0:06:13.48,0:06:17.66,Default,Kanata,0,0,0,,Don't worry about me. I don't like \Nhaving my photo taken, so I'd rather not.
+Dialogue: 0,0:06:17.66,0:06:19.28,Default,Ren,0,0,0,,{\fnTimes New ROman}Shut up, Kanata.
+Dialogue: 0,0:06:20.27,0:06:22.16,Default,Ren,0,0,0,,We're {\alpha&HFF&\t(700,701,\alpha&H00&\4a&HCE&)}doing{\alpha&HFF&\t(1300,1301,\alpha&H00&\4a&HCE&)} this.
+Dialogue: 0,0:06:22.39,0:06:25.16,Default,Ren,0,0,0,,And if you don't, I'm gonna \Nsteal your sides at dinner.
+Dialogue: 0,0:06:25.16,0:06:27.46,Default,Ren,0,0,0,,This is fun, so just do it!
+Dialogue: 0,0:06:27.46,0:06:29.58,Default,Kanata,0,0,0,,What a terrible abuse of power.
+Dialogue: 0,0:06:29.58,0:06:34.21,Default,Ren,0,0,0,,Okay, so go like this. Now that. \NThen, make a face like {\i1}this{\i0}...
+Dialogue: 0,0:06:34.21,0:06:35.92,Default,Kanata,0,0,0,,This is complicated.
+Dialogue: 0,0:06:38.87,0:06:41.68,Default,Kanata,0,0,0,,Huh. That was more fun \Nthan I thought it would be.
+Dialogue: 0,0:06:41.68,0:06:45.87,Default,Ren,0,0,0,,And no deleting it. \NYou'd better hold onto that picture.
+Dialogue: 0,0:06:45.87,0:06:47.27,Default,Ren,0,0,0,,Okay, let's go!
+Dialogue: 0,0:06:49.27,0:06:54.94,Default,Kanata,0,0,0,,This might sound so childish\Nthat you'll laugh at me, Ren...
+Dialogue: 0,0:06:54.94,0:06:58.40,Default,Kanata,0,0,0,,But Kamakura feels like a place\Nyou need a time machine to visit.
+Dialogue: 0,0:06:58.78,0:07:01.69,Default,Kanata,0,0,0,,You have modernity and \Nantiquity in close proximity,
+Dialogue: 0,0:07:02.02,0:07:05.20,Default,Kanata,0,0,0,,and I'm here retracing \Nthe steps my parents took.
+Dialogue: 0,0:07:05.20,0:07:07.36,Default,Kanata,0,0,0,,It feels like, at some point,
+Dialogue: 0,0:07:07.36,0:07:11.59,Default,Kanata,0,0,0,,we stepped into the past and we're now \Nlooking at a place they were very close to.
+Dialogue: 0,0:07:12.04,0:07:17.05,Default,Kanata,0,0,0,,And it's such a pleasant feeling. \NSo very sweet and soothing.
+Dialogue: 0,0:07:17.55,0:07:19.93,Default,Kanata,0,0,0,,All of Kamakura feels that way.
+Dialogue: 0,0:07:20.38,0:07:24.64,Default,Kanata,0,0,0,,There's just something about \Nthis city that's very attractive.
+Dialogue: 0,0:07:27.65,0:07:30.77,Default,Ren,0,0,0,,Yeah, I like Kamakura, too.
+Dialogue: 0,0:07:31.49,0:07:38.31,Default,Ren,0,0,0,,I bet your mom and dad stood here, too,\N looking out at the same scenery.
+Dialogue: 0,0:07:40.34,0:07:42.28,Default,Ren,0,0,0,,Let's take a little break.
+Dialogue: 0,0:07:43.05,0:07:45.26,Default,Ren,0,0,0,,All that walking has made me thirsty.
+Dialogue: 0,0:07:45.26,0:07:46.16,Default,Kanata,0,0,0,,Yes.
+Dialogue: 0,0:07:47.24,0:07:53.25,Default,Sign,0,0,0,,{\shad0\fs12\bord1.2\blur0.3\3c&H76DCD0&\c&H477A72&\frz22.42\pos(234.666,59.334)}Part-Time Workers
+Dialogue: 0,0:07:47.24,0:07:53.25,Default,Sign,0,0,0,,{\fnArial\bord0\shad0\blur0.3\fscx90\fs14\fax0.02\fay-0.14\c&H4C6380&\pos(280.667,88.667)\frx0\fry358}Wanted
+Dialogue: 0,0:07:47.64,0:07:50.94,Default,Kanata,0,0,0,,Ren, what does this poster say?
+Dialogue: 0,0:07:50.94,0:07:53.25,Default,Ren,0,0,0,,It says, "Part-time workers wanted."
+Dialogue: 0,0:07:58.17,0:08:02.50,Default,Kanata,0,0,0,,I think I'm going to need \Na job like yours soon, Ren.
+Dialogue: 0,0:08:03.30,0:08:08.10,Default,Kanata,0,0,0,,I need money, and I'd like an apartment\N of my own, even if it's only a small one.
+Dialogue: 0,0:08:08.10,0:08:10.44,Default,Ren,0,0,0,,Huh? But why?
+Dialogue: 0,0:08:10.44,0:08:12.56,Default,Ren,0,0,0,,You can stay with us as long as you want.
+Dialogue: 0,0:08:12.56,0:08:15.04,Default,Ren,0,0,0,,Mom and Dad both said you can.
+Dialogue: 0,0:08:15.04,0:08:17.18,Default,Kanata,0,0,0,,I'm glad you feel that way,
+Dialogue: 0,0:08:17.18,0:08:21.44,Default,Kanata,0,0,0,,but I can't take advantage of \Nyour family's kindness forever.
+Dialogue: 0,0:08:21.44,0:08:24.54,Default,Ren,0,0,0,,You're so serious about everything, Kanata.
+Dialogue: 0,0:08:24.54,0:08:27.36,Default,Ren,0,0,0,,I think Mom would be \Ndisappointed to hear you say that.
+Dialogue: 0,0:08:30.19,0:08:34.41,Default,Ren,0,0,0,,Apparently, she's always wanted a son.
+Dialogue: 0,0:08:34.69,0:08:39.40,Default,Ren,0,0,0,,I get the feeling she thinks of you\N as the child she never had.
+Dialogue: 0,0:08:39.80,0:08:41.70,Default,Ren,0,0,0,,You're handsome, polite, a little shy,
+Dialogue: 0,0:08:41.70,0:08:44.98,Default,Ren,0,0,0,,and something about you makes \Npeople wanna take care of you.
+Dialogue: 0,0:08:45.76,0:08:47.80,Default,Kanata,0,0,0,,Oh, uh, no, I...
+Dialogue: 0,0:08:47.80,0:08:50.31,Default,Kanata,0,0,0,,I've never really been that good a son.
+Dialogue: 0,0:08:50.97,0:08:51.82,Default,Kanata,0,0,0,,{\fnTimes New Roman}Never.
+Dialogue: 0,0:08:59.01,0:09:01.04,Default,Housewife,0,0,0,,Hey, you two lovebirds.
+Dialogue: 0,0:09:01.61,0:09:04.11,Default,Housewife,0,0,0,,Would you like me to take your picture?
+Dialogue: 0,0:09:04.11,0:09:06.53,Default,Kanata,0,0,0,,Uh, no, that's—
+Dialogue: 0,0:09:08.12,0:09:09.49,Default,Ren,0,0,0,,Please do!
+Dialogue: 0,0:09:13.66,0:09:15.12,Default,Ren,0,0,0,,Thank you!
+Dialogue: 0,0:09:15.12,0:09:18.89,Default,Housewife,0,0,0,,You two make such a lovely couple.\N You're both so attractive.
+Dialogue: 0,0:09:20.21,0:09:22.79,Italics,Ren,0,0,0,,"Attractive"? Aw, shucks.
+Dialogue: 0,0:09:22.79,0:09:25.12,Italics,Ren,0,0,0,,I mean, I'll admit you're handsome, Kanata...
+Dialogue: 0,0:09:25.12,0:09:28.83,Italics,Ren,0,0,0,,Ah, what do I do?\N I'm so happy, I'm getting all excited!
+Dialogue: 0,0:09:28.83,0:09:31.90,Default,Kanata,0,0,0,,I think she had the wrong idea about us.
+Dialogue: 0,0:09:32.42,0:09:35.18,Default,Ren,0,0,0,,Don't sweat the small stuff.
+Dialogue: 0,0:09:38.78,0:09:41.61,Default,Kanata,0,0,0,,Hey, stop, Ren! Don't throw sand at me.
+Dialogue: 0,0:09:44.89,0:09:46.32,Default,Kanata,0,0,0,,Payback!
+Dialogue: 0,0:09:46.98,0:09:48.95,Default,Ren,0,0,0,,C'mon, quit it!
+Dialogue: 0,0:09:48.95,0:09:51.78,Default,Ren,0,0,0,,You're gonna get sand all over my uniform!
+Dialogue: 0,0:09:51.78,0:09:54.37,Default,Kanata,0,0,0,,You stop it first, then.
+Dialogue: 0,0:09:56.94,0:09:58.33,Italics,Ren,0,0,0,,Hey, Kanata.
+Dialogue: 0,0:09:58.98,0:10:02.40,Italics,Ren,0,0,0,,What can I do for you?
+Dialogue: 0,0:10:03.85,0:10:08.22,Italics,Ren,0,0,0,,Is it okay if I stay with you forever?
+Dialogue: 0,0:10:11.33,0:10:14.38,Italics,Ren,0,0,0,,I can't deny what I'm feeling.
+Dialogue: 0,0:10:16.24,0:10:17.39,Italics,Ren,0,0,0,,Kanata...
+Dialogue: 0,0:10:17.88,0:10:19.21,Italics,Ren,0,0,0,,I love you.
+Dialogue: 0,0:10:21.02,0:10:21.35,Default,Sign,0,0,0,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(-140,218,200,218)}MF Ghost
+Dialogue: 0,0:10:21.35,0:10:21.56,Default,Sign,0,0,0,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(200,218,340,218)}MF Ghost
+Dialogue: 0,0:10:21.56,0:10:21.77,Default,Sign,0,0,0,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(340,218,420,218)}MF Ghost
+Dialogue: 0,0:10:21.77,0:10:22.77,Default,Sign,0,0,0,,{\fad(0,300)\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(420,218,440,218,0,200)}MF Ghost
+Dialogue: 1,0:10:22.56,0:10:25.07,Default,Sign,0,0,0,,{\fad(530,0)\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&H0100D1&\pos(440,218)}MF Ghost
+Dialogue: 0,0:10:26.11,0:10:26.44,Default,Sign,0,0,0,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(-140,218,200,218)}MF Ghost
+Dialogue: 0,0:10:26.44,0:10:26.65,Default,Sign,0,0,0,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(200,218,340,218)}MF Ghost
+Dialogue: 0,0:10:26.65,0:10:26.86,Default,Sign,0,0,0,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(340,218,420,218)}MF Ghost
+Dialogue: 0,0:10:26.86,0:10:30.07,Default,Sign,0,0,0,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(420,218,440,218,0,200)}MF Ghost
+Dialogue: 0,0:10:27.57,0:10:28.94,Top,Ren,0,0,0,,MF Ghost.
+Dialogue: 0,0:10:33.44,0:10:38.36,Default,Ogata,0,0,0,,C'mon, Kanata. I wasn't expecting to \Nmake any prize money in the first place.
+Dialogue: 0,0:10:38.36,0:10:41.00,Default,Ogata,0,0,0,,I can't possibly take half of it.
+Dialogue: 0,0:10:41.38,0:10:44.86,Default,Ogata,0,0,0,,You'll agree to rewrite the contract, right?
+Dialogue: 0,0:10:44.86,0:10:47.64,Default,Ogata,0,0,0,,At least make it an 80/20 split.
+Dialogue: 0,0:10:47.95,0:10:52.75,Default,Kanata,0,0,0,,No. You're fully entitled to half the \Nprize money, as far as I'm concerned.
+Dialogue: 0,0:10:53.07,0:11:00.83,Default,Kanata,0,0,0,,You own the car, and if I total it today,\N you'll be the one who loses out.
+Dialogue: 0,0:11:00.83,0:11:04.51,Default,Ogata,0,0,0,,It's an old car and not worth all that much.
+Dialogue: 0,0:11:04.51,0:11:07.78,Default,Ogata,0,0,0,,Considering the amount of risk \Nyou're taking, it's just unfair.
+Dialogue: 0,0:11:07.78,0:11:09.96,Default,Kanat,0,0,0,,I won't agree to having it rewritten.
+Dialogue: 0,0:11:09.96,0:11:13.82,Default,Kanat,0,0,0,,I'm in this for the challenge, \Nnot the prize money.
+Dialogue: 0,0:11:14.74,0:11:18.81,Default,Ogata,0,0,0,,Don't sound so selfless, man.\NIt just makes it harder.
+Dialogue: 0,0:11:18.81,0:11:19.87,Default,Lady Server,0,0,0,,Here you are.
+Dialogue: 0,0:11:20.28,0:11:22.82,Default,Lady Server,0,0,0,,One Japanese-style hamburg \Nsteak and one healthy curry.
+Dialogue: 0,0:11:22.82,0:11:24.57,Default,Kakeru,0,0,0,,Oh, the burger's mine.
+Dialogue: 0,0:11:31.16,0:11:33.51,Default,Kakeru,0,0,0,,On second thought, \NI should've ordered that.
+Dialogue: 0,0:11:33.81,0:11:35.26,Default,Kakeru,0,0,0,,I'm gonna take a bite.
+Dialogue: 0,0:11:35.26,0:11:39.22,Default,Nozomi,0,0,0,,Ew, gross. I hadn't even touched it yet.
+Dialogue: 0,0:11:39.46,0:11:43.21,Default,Nozomi,0,0,0,,"I should've ordered that," my butt.\NQuit screwing around, dum-dum.
+Dialogue: 0,0:11:44.11,0:11:45.92,Italics,Kanata,0,0,0,,Those two seem to get along well.
+Dialogue: 0,0:11:45.92,0:11:49.13,Default,Ogata,0,0,0,,I'm gonna order something sweet. \NWhat about you, Kanata?
+Dialogue: 0,0:11:49.83,0:11:51.35,Default,Ogata,0,0,0,,Want some dessert?
+Dialogue: 0,0:11:51.35,0:11:54.87,Default,Kanata,0,0,0,,No dessert for me. I'll grab a coffee.
+Dialogue: 0,0:11:58.72,0:12:00.70,Default,Kanata,0,0,0,,You can go first. {\fnTimes New Roman}Please.
+Dialogue: 0,0:12:00.97,0:12:02.26,Default,Nozomi,0,0,0,,Thanks.
+Dialogue: 0,0:12:02.58,0:12:05.64,Italics,Nozomi,0,0,0,,Oh, wow, what a hottie!
+Dialogue: 0,0:12:08.96,0:12:12.41,Italics,Nozomi,0,0,0,,That was a real treat for the eyes. So cool.
+Dialogue: 0,0:12:13.38,0:12:14.68,Default,Nozomi,0,0,0,,Hey, look!
+Dialogue: 0,0:12:14.68,0:12:17.80,Default,Nozomi,0,0,0,,It's the 86 car! The genuine article!
+Dialogue: 0,0:12:18.39,0:12:21.42,Default,Nozomi,0,0,0,,Remember seeing it in \Nqualifying the other day?
+Dialogue: 0,0:12:21.42,0:12:24.30,Default,Kakeru,0,0,0,,For real? And we were eating \Nin the same restaurant?
+Dialogue: 0,0:12:24.30,0:12:26.52,Default,Kakeru,0,0,0,,See anyone that seemed like the driver?
+Dialogue: 0,0:12:30.80,0:12:32.25,Default,Nozomi,0,0,0,,Wait, is it you?
+Dialogue: 0,0:12:32.78,0:12:34.70,Default,Nozomi,0,0,0,,Katagiri Kanata-kun?
+Dialogue: 0,0:12:34.70,0:12:36.29,Default,Kanata,0,0,0,,Um, yes?
+Dialogue: 0,0:12:36.29,0:12:41.10,Default,Nozomi,0,0,0,,What crazy luck! Running into the super \Nrookie on everyone's lips at this place!
+Dialogue: 0,0:12:41.10,0:12:45.54,Default,Nozomi,0,0,0,,I'm Kitahara Nozomi. \NI'll see you again later.
+Dialogue: 0,0:12:46.09,0:12:47.13,Default,Ogata,0,0,0,,Later?
+Dialogue: 0,0:12:47.68,0:12:48.84,Default,Kakeru,0,0,0,,Come on, Nozomi.
+Dialogue: 0,0:12:48.84,0:12:50.39,Default,Nozomi,0,0,0,,Ah, shut up.
+Dialogue: 0,0:12:50.39,0:12:51.53,Default,Nozomi,0,0,0,,See ya.
+Dialogue: 0,0:12:53.87,0:12:57.28,Default,Kakeru,0,0,0,,He's slightly hot and \Nyou're practically drooling over him.
+Dialogue: 0,0:12:57.28,0:12:59.35,Default,Nozomi,0,0,0,,So what? Leave me alone.
+Dialogue: 0,0:13:12.12,0:13:13.94,Default,Ogata,0,0,0,,It really was them.
+Dialogue: 0,0:13:13.94,0:13:18.91,Default,Ogata,0,0,0,,Yashio Kakeru in the White Lotus and \NKitahara Nozomi in the red Alfa Romeo.
+Dialogue: 0,0:13:18.91,0:13:20.87,Default,Ogata,0,0,0,,People call them the "Yashi-Kita Gang."
+Dialogue: 0,0:13:20.87,0:13:24.87,Default,Ogata,0,0,0,,They've got different last names, \Nbut they're biological siblings.
+Dialogue: 0,0:13:25.18,0:13:28.02,Default,Ogata,0,0,0,,MFG is fundamentally a solo competition,
+Dialogue: 0,0:13:28.02,0:13:31.39,Default,Ogata,0,0,0,,but the two of them are remarkably\N coordinated when they race.
+Dialogue: 0,0:13:31.39,0:13:33.84,Default,Ogata,0,0,0,,Especially with how they use slipstreams.
+Dialogue: 0,0:13:34.81,0:13:36.50,Default,Kanata,0,0,0,,Slipstreams...
+Dialogue: 0,0:13:48.81,0:13:54.02,Top Italics,Commentator,0,0,0,,That was this season's theme song, brought \Nto you by the fourth generation of Angels,
+Dialogue: 0,0:13:54.02,0:13:57.11,Top Italics,Commentator,0,0,0,,the newly released\N "No Fear of Blind Corners."
+Dialogue: 0,0:13:57.57,0:14:01.24,Top Italics,Commentator,0,0,0,,It went straight into the charts at \Nnumber three, so that's a great start.
+Dialogue: 0,0:14:01.24,0:14:02.65,Default,Man Audience A,0,0,0,,Hey, look at that one.
+Dialogue: 0,0:14:02.65,0:14:04.83,Default,Woman Audience A,0,0,0,,She changed her hair.
+Dialogue: 0,0:14:06.63,0:14:10.54,Top Italics,Commentator,0,0,0,,And a very good afternoon to all \N30 million MFG fans across the globe.
+Dialogue: 0,0:14:10.54,0:14:12.25,Top Italics,Commentator,0,0,0,,I'm your commentator, Tanaka Yoji.
+Dialogue: 0,0:14:12.65,0:14:17.42,Top Italics,Commentator,0,0,0,,My guest in the booth today is someone who \Nhad an attention-grabbing racing career...
+Dialogue: 0,0:14:17.42,0:14:20.89,Default,Commentator,0,0,0,,...and who is currently a racing coach.
+Dialogue: 0,0:14:20.89,0:14:23.46,Default,Commentator,0,0,0,,Kogashiwa Kai is here with me.
+Dialogue: 0,0:14:23.82,0:14:26.35,Default,Kogashiwa,0,0,0,,Hey, it's a pleasure to be here.
+Dialogue: 0,0:14:26.74,0:14:29.00,Default,Commentator,0,0,0,,Now, one rumor I've heard, Kogashiwa-san,
+Dialogue: 0,0:14:29.00,0:14:33.92,Default,Commentator,0,0,0,,is that you're closely connected \Nto the bigwigs running MFG.
+Dialogue: 0,0:14:33.92,0:14:37.36,Default,Kogashiwa,0,0,0,,I'd say so. We're friends\N and we go way back.
+Dialogue: 0,0:14:37.58,0:14:39.26,Top Italics,Commentator,0,0,0,,So if you don't mind me asking,
+Dialogue: 0,0:14:39.26,0:14:44.58,Top Italics,Commentator,0,0,0,,do you have any info on the identity\N of the mysterious "Ryo Takahashi"?
+Dialogue: 0,0:14:44.58,0:14:46.71,Top Italics,Kogashiwa,0,0,0,,Well, I guess I do...
+Dialogue: 0,0:14:46.71,0:14:50.23,Top Italics,Kogashiwa,0,0,0,,But he warned me not to talk about it,\N so I'm not at liberty to say.
+Dialogue: 0,0:14:50.23,0:14:53.31,Top Italics,Commentator,0,0,0,,I see. That makes sense.
+Dialogue: 0,0:14:54.08,0:14:55.69,Default,Commentator,0,0,0,,Speaking of men of mystery,
+Dialogue: 0,0:14:55.69,0:15:00.09,Default,Commentator,0,0,0,,let's talk about Katagiri Kanata, who made \Nit through qualifying in his first race.
+Dialogue: 0,0:15:00.09,0:15:03.51,Top Italics,Commentator,0,0,0,,Given that I call myself \N"MFG's walking encyclopedia,"
+Dialogue: 0,0:15:03.51,0:15:07.77,Top Italics,Commentator,0,0,0,,I felt it was incumbent on me to make \Nsome international calls to England,
+Dialogue: 0,0:15:07.77,0:15:10.32,Top Italics,Commentator,0,0,0,,and after a few inquiries \Nin less-than-perfect English,
+Dialogue: 0,0:15:10.32,0:15:13.56,Top Italics,Commentator,0,0,0,,I was able to dig up some \Nreal dynamite info on him.
+Dialogue: 0,0:15:13.78,0:15:17.28,Top Italics,Commentator,0,0,0,,When the time is right, \NI'll share that information with you all.
+Dialogue: 0,0:15:17.85,0:15:21.84,Top Italics,Commentator,0,0,0,,But right now, there's only 10 minutes \Nto go before the start of the race.
+Dialogue: 0,0:15:21.84,0:15:28.12,Top Italics,Commentator,0,0,0,,My goosebumps aren't going away as we near\Nthe long-awaited start of this opening race.
+Dialogue: 0,0:15:28.83,0:15:33.57,Top Italics,Commentator,0,0,0,,With the drivers' meeting now over, \Nthe 15 racers descend from the bus.
+Dialogue: 0,0:15:34.32,0:15:36.95,Top Italics,Commentator,0,0,0,,There's the polesitter, Ishigami.
+Dialogue: 0,0:15:36.95,0:15:41.62,Top Italics,Commentator,0,0,0,,And the driver in second is Sakamoto Yudai, \Nwith his hood up and face hidden as usual.
+Dialogue: 0,0:15:41.62,0:15:45.18,Top Italics,Commentator,0,0,0,,And next, here's the \Nprincely young Beckenbauer.
+Dialogue: 0,0:15:45.60,0:15:47.64,Top Italics,Commentator,0,0,0,,Starting fourth is Otani in the AMG.
+Dialogue: 0,0:15:47.64,0:15:50.14,Top Italics,Commentator,0,0,0,,It's sixth spot for Yanagida in the BMW.
+Dialogue: 0,0:15:50.14,0:15:55.15,Top Italics,Commentator,0,0,0,,Jackson Taylor in the Porsche is seventh. \NThe drivers of the European makes look fierce.
+Dialogue: 0,0:15:55.37,0:15:57.96,Top Italics,Commentator,0,0,0,,The Godly Fifteen aura radiates from them.
+Dialogue: 0,0:15:57.96,0:16:00.49,Top Italics,Commentator,0,0,0,,This is already enough \Nto get my heart pounding.
+Dialogue: 0,0:16:01.10,0:16:03.34,Top Italics,Commentator,0,0,0,,The Kamikaze Outlaw, Aiba Shun.
+Dialogue: 0,0:16:03.34,0:16:06.45,Top Italics,Commentator,0,0,0,,And behind him is the rookie,\N Katagiri Kanata.
+Dialogue: 0,0:16:06.83,0:16:11.91,Top Italics,Commentator,0,0,0,,He's a hybrid himself, with a Japanese father \Nand English mother. And handsome to boot!
+Dialogue: 0,0:16:12.33,0:16:14.70,Top Italics,Commentator,0,0,0,,I can only imagine the \Nfemale fans he'll attract.
+Dialogue: 0,0:16:14.70,0:16:18.60,Italics,Seven,0,0,0,,You didn't have to say all that.\NTanaka-san, you stupid idiot.
+Dialogue: 0,0:16:18.60,0:16:24.05,Top Italics,Commentator,0,0,0,,The Godly Fifteen are crossing into the \Npaddock constructed on the Seisho Bypass.
+Dialogue: 0,0:16:24.05,0:16:29.68,Top Italics,Commentator,0,0,0,,Their engines running, all 15 vehicles \Nawait the arrival of their drivers.
+Dialogue: 0,0:16:30.54,0:16:33.80,Default,Kanata,0,0,0,,Aiba-senpai, thanks for the\Norgan meat feast the other night.
+Dialogue: 0,0:16:33.80,0:16:37.61,Default,Aiba,0,0,0,,No sweat. It's one of my usual haunts, \Nso I'll take you again someday.
+Dialogue: 0,0:16:37.61,0:16:38.68,Default,Kanata,0,0,0,,Wow!
+Dialogue: 0,0:16:38.68,0:16:41.93,Default,Oishi,0,0,0,,An Aventador? Hell no.
+Dialogue: 0,0:16:41.93,0:16:44.65,Default,Oishi,0,0,0,,They're for drag races. \NIt'd be no good in MFG.
+Dialogue: 0,0:16:45.12,0:16:48.14,Default,Oishi,0,0,0,,Get me a Huracán Performante.
+Dialogue: 0,0:16:48.14,0:16:51.87,Default,Oishi,0,0,0,,I don't care how much it costs. \NJust have it ready by the next race.
+Dialogue: 0,0:16:51.87,0:16:55.38,Italics,Aiba,0,0,0,,Damn, Oishi. You're still as spoiled as ever.
+Dialogue: 0,0:16:55.38,0:16:59.70,Italics,Aiba,0,0,0,,The problem is your lack of skills, \Nnot the car's lack of power.
+Dialogue: 0,0:16:59.70,0:17:01.59,Italics,Aiba,0,0,0,,Figure that out already.
+Dialogue: 0,0:17:02.10,0:17:04.29,Default,Aiba,0,0,0,,I'd better go. Stay on your toes, Kanata.
+Dialogue: 0,0:17:04.29,0:17:06.33,Default,Kanata,0,0,0,,Good luck to you, too, Aiba-senpai.
+Dialogue: 0,0:17:07.78,0:17:11.82,Italics,Aiba,0,0,0,,The race is about to start and \Nhe's not showing any signs of nerves.
+Dialogue: 0,0:17:12.52,0:17:14.97,Italics,Aiba,0,0,0,,That Kanata's one strange guy.
+Dialogue: 0,0:17:14.97,0:17:18.90,Italics,Aiba,0,0,0,,He's got the unshakable vibe of \Na battle-hardened veteran racer.
+Dialogue: 0,0:17:18.90,0:17:20.70,Italics,Aiba,0,0,0,,But despite that, he's still likable.
+Dialogue: 0,0:17:21.61,0:17:24.82,Default,Commentator,0,0,0,,There's less than one minute to the start.
+Dialogue: 0,0:17:24.82,0:17:29.38,Top Italics,Commentator,0,0,0,,And even up here in the booth, I feel like \Nmy heart's going to jump out of my mouth.
+Dialogue: 0,0:17:34.29,0:17:39.83,Top Italics,Commentator,0,0,0,,The eight angels are lined up near the gate\N to see the drivers off on their way out.
+Dialogue: 0,0:17:42.30,0:17:46.22,Italics,Aiba,0,0,0,,My one goal above all others is to be \Nstanding on the podium come the end.
+Dialogue: 0,0:17:46.53,0:17:50.72,Italics,Aiba,0,0,0,,Oughta be easy, right? I'm starting fifth,\N so I just have to pass two cars.
+Dialogue: 0,0:17:50.72,0:17:54.85,Italics,Aiba,0,0,0,,Four years in, and I've never \Nbeen this motivated before.
+Dialogue: 0,0:17:55.18,0:17:58.31,Italics,Aiba,0,0,0,,I'm not letting anyone else \Nget a kiss from Number Seven!
+Dialogue: 0,0:17:58.31,0:18:02.43,Top Italics,Commentator,0,0,0,,Those who make it onto the podium receive \Na kiss on the cheek from one of the Angels.
+Dialogue: 0,0:18:02.43,0:18:04.42,Top Italics,Commentator,0,0,0,,And it's winner's choice!
+Dialogue: 0,0:18:06.14,0:18:10.91,Top Italics,Commentator,0,0,0,,And so, the Porsche with the \Nnumber 1 on it slowly exits the gate.
+Dialogue: 0,0:18:11.42,0:18:16.93,Top Italics,Commentator,0,0,0,,All cars are limited to 40 kph\Nuntil the last one is through the gate.
+Dialogue: 0,0:18:16.93,0:18:21.92,Top Italics,Commentator,0,0,0,,Each driver's drone flies\Nahead of them at that speed,
+Dialogue: 0,0:18:22.31,0:18:26.05,Top Italics,Commentator,0,0,0,,and if they pass their drone \Nbefore the blue signal,
+Dialogue: 0,0:18:26.05,0:18:28.88,Top Italics,Commentator,0,0,0,,they get penalized for a jump start.
+Dialogue: 0,0:18:28.88,0:18:32.14,Top Italics,Commentator,0,0,0,,It's only 15 seconds added\N to their overall time...
+Dialogue: 0,0:18:32.14,0:18:35.64,Default,Commentator,0,0,0,,...but that's enough to \Nguarantee a last-place finish.
+Dialogue: 0,0:18:36.81,0:18:39.37,Top Italics,Commentator,0,0,0,,The fleet of cars exits \Nthe gate one after another.
+Dialogue: 0,0:18:41.35,0:18:42.65,Top Italics,Commentator,0,0,0,,And now...
+Dialogue: 0,0:18:43.96,0:18:48.79,Top Italics,Commentator,0,0,0,,the 86 car, in last place, \Nhas cleared the gate.
+Dialogue: 0,0:18:53.11,0:18:56.34,Top Italics,Commentator,0,0,0,,All 15 monsters roar away!
+Dialogue: 0,0:18:56.34,0:19:02.05,Top Italics,Commentator,0,0,0,,Just listen to that noise! \NCan you even hear me over it?
+Dialogue: 0,0:19:02.05,0:19:05.63,Default,Man AA,0,0,0,,This is so awesome.\NThis is what races are meant to be like!
+Dialogue: 0,0:19:05.92,0:19:08.81,Default,Man BB,0,0,0,,EV races put me to sleep!
+Dialogue: 0,0:19:09.18,0:19:13.58,Top Italics,Commentator,0,0,0,,And just barely avoiding a jump start,\N here comes the 9 car, the GTR!
+Dialogue: 0,0:19:13.58,0:19:17.02,Top Italics,Commentator,0,0,0,,He's challenging Otani's AMG already!
+Dialogue: 0,0:19:17.02,0:19:18.90,Default,Man AA,0,0,0,,Hell yeah! Go for it, Aiba!
+Dialogue: 0,0:19:18.90,0:19:21.48,Default,Man BB,0,0,0,,Show us what the GTR can {\i1}really{\i0} do!
+Dialogue: 0,0:19:21.48,0:19:24.65,Top Italics,Commentator,0,0,0,,And he pulls off a successful\N overtake on the AMG!
+Dialogue: 0,0:19:24.65,0:19:30.53,Top Italics,Commentator,0,0,0,,Up one place already, it seems Aiba Shun\N doesn't know the meaning of the word "defense"!
+Dialogue: 0,0:19:30.53,0:19:34.49,Top Italics,Commentator,0,0,0,,He's the driver who sends the \Ncrowd wild the most in MFG!
+Dialogue: 0,0:19:34.77,0:19:39.00,Top Italics,Commentator,0,0,0,,Yet despite his huge popularity and\N friendly nature, he's unlucky in love.
+Dialogue: 0,0:19:39.00,0:19:42.27,Default,Kogashiwa,0,0,0,,That was definitely part of Aiba-kun's plan.
+Dialogue: 0,0:19:42.27,0:19:48.21,Default,Kogashiwa,0,0,0,,The AMG GT S is rear-wheel drive, so it needs\N to warm up its tires to get any real traction.
+Dialogue: 0,0:19:48.66,0:19:49.80,Default,Commentator,0,0,0,,I see.
+Dialogue: 0,0:19:50.39,0:19:53.81,Top Italics,Commentator,0,0,0,,Ishigami in first steadily forges ahead.
+Dialogue: 0,0:19:53.81,0:19:56.43,Top Italics,Commentator,0,0,0,,A little farther back, \Nit's bumper to bumper.
+Dialogue: 0,0:19:56.43,0:20:00.77,Top Italics,Commentator,0,0,0,,The 12, 5, 9, and 7 cars are \Nall fighting over second place!
+Dialogue: 0,0:20:05.14,0:20:10.03,Top Italics,Commentator,0,0,0,,Beckenbauer in the 12 is steadily gapping \Nthe group that's now competing for third.
+Dialogue: 0,0:20:10.03,0:20:17.00,Top Italics,Commentator,0,0,0,,Given how many 600 HP monsters he's up against,\N that's an unexpected turn of events.
+Dialogue: 0,0:20:17.00,0:20:19.70,Top Italics,Commentator,0,0,0,,Your thoughts on it, Kogashiwa-san?
+Dialogue: 0,0:20:19.70,0:20:22.22,Top Italics,Kogashiwa,0,0,0,,I'd chalk it up to his \Ntire management skills.
+Dialogue: 0,0:20:22.22,0:20:25.67,Top Italics,Kogashiwa,0,0,0,,He's extremely adept at\N getting heat into his tires.
+Dialogue: 0,0:20:26.01,0:20:30.17,Top Italics,Kogashiwa,0,0,0,,Drivers at this level are able\N to gauge the surface temperature
+Dialogue: 0,0:20:30.17,0:20:32.42,Top Italics,Kogashiwa,0,0,0,,of all four tires pretty accurately.
+Dialogue: 0,0:20:32.42,0:20:39.39,Top Italics,Kogashiwa,0,0,0,,Not only that, but they can warm up or \Ncool down individual tires when necessary.
+Dialogue: 0,0:20:39.39,0:20:41.54,Top Italics,Commentator,0,0,0,,That's actually possible?
+Dialogue: 0,0:20:41.54,0:20:42.82,Top Italics,Kogashiwa,0,0,0,,It sure is.
+Dialogue: 0,0:20:44.27,0:20:47.73,Top Italics,Kogashiwa,0,0,0,,But Beckenbauer is a world-class talent.
+Dialogue: 0,0:20:47.94,0:20:53.54,Top Italics,Kogashiwa,0,0,0,,I'd wager out of everyone in this race, \Nhe might be the only one who can do that.
+Dialogue: 0,0:20:57.57,0:20:59.53,Italics,Kanata,0,0,0,,My rear left could do with a bit more heat.
+Dialogue: 0,0:21:10.42,0:21:14.13,Italics,Ogata,0,0,0,,Ogata here! What was that slide just now?!\N Is something wrong, Kanata?!
+Dialogue: 0,0:21:14.13,0:21:17.47,Default,Ogata,0,0,0,,Are you having issues\N with the car's balance?!
+Dialogue: 0,0:21:17.47,0:21:20.33,Italics,Kanata,0,0,0,,No problems. Just a minor adjustment.
+Dialogue: 0,0:21:20.64,0:21:22.31,Default,Kanata,0,0,0,,It's all looking better now.
+Dialogue: 0,0:21:22.31,0:21:24.31,Italics,Ogata,0,0,0,,Don't scare me like that.
+Dialogue: 0,0:21:24.31,0:21:26.51,Default,Ogata,0,0,0,,You're off to a good start.
+Dialogue: 0,0:21:26.51,0:21:29.52,Default,Ogata,0,0,0,,Kinda surprised the cars in \Nfront aren't getting away.
+Dialogue: 0,0:21:29.52,0:21:32.48,Default,Ogata,0,0,0,,This isn't qualifying anymore, Ogata-san.
+Dialogue: 0,0:21:32.89,0:21:36.45,Default,Ogata,0,0,0,,The Honda and Alfa in front \Nof me are battling hard.
+Dialogue: 0,0:21:36.45,0:21:40.07,Default,Ogata,0,0,0,,But with no one around me, \NI can take my ideal lines.
+Dialogue: 0,0:21:40.30,0:21:42.79,Default,Ogata,0,0,0,,I get it. So that's what you mean.
+Dialogue: 0,0:21:42.79,0:21:45.66,Default,Kanata,0,0,0,,And the moment where \NI join their battle...
+Dialogue: 0,0:21:45.99,0:21:47.71,Default,Kanata,0,0,0,,may come sooner than I expected.
+Dialogue: 0,0:23:31.56,0:23:35.06,Italics,Narration,0,0,0,,Next time, Turn 05: Teamwork.
+
